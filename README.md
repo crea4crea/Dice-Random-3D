@@ -1,36 +1,21 @@
-# 🎲 Dice Random 3D — Official Developer Page
+# Dice Random 3D
 
-Welcome to the official page of **Konstantin Zhuravitski (`crea4crea`)** — independent Android developer.
+A 3D polyhedral dice simulator for Android built with OpenGL ES and Jetpack Compose. Made for tabletop and role-playing games (D&D, Pathfinder, etc.) when you don't have physical dice on hand.
 
----
+## Features
+- Full polyhedral set: **D4, D6, D8, D10, D12, D20** (roll 1 to 6 dice at once).
+- Multiple ways to roll: tap the button, tap the 3D table, or shake your phone.
+- Modifiers (`+` / `−`) for tracking RPG bonuses and penalties.
+- Roll history for the last 20 throws with formulas and timestamps.
+- Light and dark themes, plus a Keep Screen On mode during sessions.
+- Support for 27 languages with instant switching inside Settings.
 
-## 📱 Dice Random 3D for Android
+## Download
+The latest APK file is available in **[Releases](https://github.com)**.
 
-**Dice Random 3D** is a realistic, lightweight 3D polyhedral dice roller built with **Kotlin**, **Jetpack Compose**, and **OpenGL ES 2.0**. Designed for tabletop games, RPGs (D&D, Pathfinder), and quick everyday decisions.
+## Privacy Policy
+**Dice Random 3D** does not collect, store, or share any personal user data (such as names, phone numbers, location, or contacts). All app settings (language, theme, sound, vibration) are stored locally on your device only. The ad-supported version may use third-party ad networks (AADS) to display banners, which process anonymized technical identifiers in accordance with their privacy policies.
 
-### ✨ Key Features
-- **Full Polyhedral Set:** Supports **D4, D6, D8, D10, D12, and D20** (roll 1 to 6 dice at once).
-- **Realistic 3D Physics & OpenGL Graphics:** Smooth rotation, dynamic table shadows, and crystal-clear face readability.
-- **Multiple Roll Controls:** Tap the Roll button, tap directly on the 3D table, or shake your phone.
-- **RPG Modifiers (`+` / `−`):** Add bonuses or penalties to your total score with a long-press reset to `0`.
-- **Roll History:** Automatically tracks your last 20 rolls with formulas and timestamps.
-- **Light & Dark Table Themes:** Comfortable play day or night with **Keep Screen On** mode.
-- **27 Languages Supported:** Instant in-app language switcher and automatic system locale detection.
-
-### 📥 Download
-- 👉 **[Download Latest APK (Releases)](https://github.com)**
-
----
-
-## 🔒 Privacy Policy
-
-**Dice Random 3D** respects your privacy:
-- The application **does not collect, store, or share** any personal user data (such as names, phone numbers, contacts, or location).
-- All app preferences (theme, language, sound, vibration) are stored locally on your device.
-- Third-party ad networks (such as AADS) may display non-intrusive `320×50` banners and process anonymized technical data in accordance with their privacy policies.
-
----
-
-## 📬 Contact & Support
-- **Developer:** Konstantin Zhuravitski
-- **Email:** [crea4crea@gmail.com](mailto:crea4crea@gmail.com)
+## Contact
+Developer: Konstantin Zhuravitski  
+Email: crea4crea@gmail.com
