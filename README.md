@@ -32,5 +32,5 @@ Welcome to the official page of **Konstantin Zhuravitski (`crea4crea`)** — ind
 ---
 
 ## 📬 Contact & Support
-- **Developer:** Konstantin Zhuravitsky
+- **Developer:** Konstantin Zhuravitski
 - **Email:** [crea4crea@gmail.com](mailto:crea4crea@gmail.com)
