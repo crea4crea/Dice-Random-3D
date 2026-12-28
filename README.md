@@ -1,6 +1,6 @@
 # 🎲 Dice Random 3D — Official Developer Page
 
-Welcome to the official page of **Konstantin Zhuravitsky (`crea4crea`)** — independent Android developer.
+Welcome to the official page of **Konstantin Zhuravitski (`crea4crea`)** — independent Android developer.
 
 ---
 
