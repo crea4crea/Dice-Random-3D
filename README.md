@@ -20,7 +20,7 @@ A 3D polyhedral dice simulator for Android built with OpenGL ES and Jetpack Comp
 <img width="220" alt="Screenshot_08" src="https://github.com/user-attachments/assets/ae375a11-d17d-4f76-8529-aacec2757af3" />
 
 ## Download
-The latest APK file is available in **[Releases](https://github.com)**.
+The latest APK file is available in **[Releases](https://github.com/crea4crea/Dice-Random-3D/releases)**.
 
 ## Privacy Policy
 **Dice Random 3D** does not collect, store, or share any personal user data (such as names, phone numbers, location, or contacts). All app settings (language, theme, sound, vibration) are stored locally on your device only. The ad-supported version may use third-party ad networks (AADS) to display banners, which process anonymized technical identifiers in accordance with their privacy policies.
