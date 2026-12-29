@@ -28,3 +28,12 @@ The latest APK file is available in **[Releases](https://github.com)**.
 ## Contact
 Developer: Konstantin Zhuravitski  
 Email: crea4crea@gmail.com
+
+<!-- BEGIN AADS AD UNIT 2467655 -->
+
+<div id="frame" style="width: 320px;margin: auto;z-index: 99998;height: auto">
+          <iframe data-aa='2467655' src='//ad.a-ads.com/2467655/?size=320x50'
+                            style='border:0; padding:0; width:320px; height:50px; overflow:hidden;display: block;margin: auto'></iframe>
+        </div>
+
+<!-- END AADS AD UNIT 2467655 -->
